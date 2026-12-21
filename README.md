@@ -12,4 +12,4 @@ On a fresh Homebrew, trust the tap first:
 brew trust slyotis/slytech
 ```
 
-The casks in `Casks/` are written by each app's release workflow, not by hand. Their source lives in each repo's `packaging/homebrew/Casks`, for slycbar in [`packaging/homebrew`](https://github.com/SlyOtis/slycbar/tree/main/packaging/homebrew), so changes go there.
+The casks in `Casks/` are written by each app's `just deploy`, not by hand. Their source lives in each repo's `packaging/homebrew/Casks`, for slycbar in [`packaging/homebrew`](https://github.com/SlyOtis/slycbar/tree/main/packaging/homebrew), so changes go there.
