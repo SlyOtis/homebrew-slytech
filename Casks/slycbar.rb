@@ -1,6 +1,6 @@
 cask "slycbar" do
-  version "1.0.8"
-  sha256 "3c0dbfb888c389f6ff53e578147c95fa117cfc5da2dd7a9e678e4e58fe71e63b"
+  version "1.0.9"
+  sha256 "39c3a2706bb35014f0dca49cf1fa69a960919c4fef20c4e059c1e3c21c802688"
 
   url "https://github.com/SlyOtis/slycbar/releases/download/v#{version}/slycbar-#{version}-arm64.zip"
   name "slycbar"
@@ -14,7 +14,6 @@ cask "slycbar" do
 
   depends_on arch: :arm64
   depends_on macos: ">= :sonoma"
-  depends_on formula: "postgresql@18"
 
   app "slycbar.app"
   binary "#{appdir}/slycbar.app/Contents/Helpers/slycbar"
