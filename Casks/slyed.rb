@@ -1,6 +1,6 @@
 cask "slyed" do
-  version "1.0.8"
-  sha256 "11d53809b63ef13f046db441345d3d23b47abd8dfd0a51e279fb743b08a8d4a2"
+  version "1.0.9"
+  sha256 "1ed79c9d938cf629505ed1b995eeca53b437439e41cd30281830d257892403bd"
 
   url "https://github.com/SlyOtis/slyed/releases/download/v#{version}/slyed-#{version}-arm64.zip"
   name "Slyed"
